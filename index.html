@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Budgeting Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>My Budgeting App</h1>
+        <p>Track savings, funds, weekly spending, and essential needs.</p>
+      </header>
+
+      <section class="panel" aria-label="Budget inputs">
+        <h2>Enter Your Numbers</h2>
+        <p class="helper">Type your amounts below. Totals update automatically.</p>
+        <label class="input-label" for="generalSavingsInput">General Savings</label>
+        <input id="generalSavingsInput" class="amount-input" type="number" min="0" step="0.01" />
+      </section>
+
+      <section class="summary-grid" aria-label="Budget summary">
+        <article class="card highlight">
+          <h2>General Savings</h2>
+          <p id="generalSavings" class="amount">$0.00</p>
+          <small>Emergency cushion + long-term reserve</small>
+        </article>
+
+        <article class="card">
+          <h2>Total Weekly Spending</h2>
+          <p id="weeklySpendingTotal" class="amount">$0.00</p>
+          <small>Across all tracked categories</small>
+        </article>
+
+        <article class="card">
+          <h2>Needs This Week</h2>
+          <p id="needsTotal" class="amount">$0.00</p>
+          <small>Must-pay essentials</small>
+        </article>
+      </section>
+
+      <section class="panel" aria-label="Savings funds">
+        <h2>Savings Funds</h2>
+        <div id="savingsFunds" class="item-grid"></div>
+      </section>
+
+      <section class="panel" aria-label="Weekly spending">
+        <h2>Weekly Spending Amounts</h2>
+        <div id="weeklySpending" class="item-grid"></div>
+      </section>
+
+      <section class="panel" aria-label="Needs breakdown">
+        <h2>Needs Breakdown</h2>
+        <div id="needs" class="item-grid"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
